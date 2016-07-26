@@ -4,7 +4,7 @@ This page describes the process for creating snapshots of VertNet. New snapshots
 
 Note: If the schema for the full dump changes and the change is to be propagated through the vertnet_latest table in BigQuery, then the SELECT statements in this document will have to be amended. If they are, notify AmphibiaWeb of the change, as they rely on the schema for their automated database update.
 
-Prerequisites: A full dump table with name of the form full_yyyymmdd has been made in BigQuery using the fullDump.py script (see https://github.com/VertNet/bigquery/tree/master/fullDump). 
+Prerequisites: A full dump table with name of the form full_yyyymmdd has been made in BigQuery using the bigquery_loader.py script (see https://github.com/VertNet/post-harvest-processor/blob/master/lib/bigquery_loader.py). 
 
 ## Create vertnet_latest Table
 This step is unnecessary if the table vertnet_latest is already populated with the latest full dump from the VertNet harvest. 
