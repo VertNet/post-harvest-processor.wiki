@@ -10,6 +10,7 @@ The post-harvest processor is a series of steps in a broader data mobilization w
 * Check processed files in a GCS directory tree for duplicates and counts
 * Index: 
 * Load files from processed folders into BigQuery for data sets of interest specified by GCS directory
+* Create Taxon Subset snapshots: 
 
 # Harvest First
 Indexing begins with data harvested (https://github.com/VertNet/gulo/wiki/Harvest-Workflow) to Google Cloud Storage at:
