@@ -463,7 +463,7 @@ lower(class) LIKE '%elasmobr%' OR
 lower(class)='leptocardii' OR
 lower(class)='myxini' OR
 lower(class)='pisces' OR
-lower(class)='placodermi' OR
+lower(class)='placodermi'
 ```
 
 Click on the Show Options button. Click on the Select Table button. Enter vertnet_latest_fishes as the Table ID. Click on the OK button.
