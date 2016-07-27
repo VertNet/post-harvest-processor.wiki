@@ -21,7 +21,7 @@ In the Select Destination Table dialog:
 * Dataset: dumps
 * Table ID: vertnet_latest_amphibiaweb
 
-Enter the following in the New Query text box and click on Run Query:
+Enter the following in the New Query text box:
 ```
 SELECT 
 dctype,
