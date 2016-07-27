@@ -24,7 +24,7 @@ In the Select Destination Table dialog:
 Enter the following in the New Query text box and click on Run Query:
 ```
 SELECT 
-type,
+dctype,
 institutioncode,
 collectioncode,
 catalognumber,
