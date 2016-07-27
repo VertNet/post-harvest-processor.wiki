@@ -8,7 +8,7 @@ The post-harvest processor is a series of steps in a broader data mobilization w
 * **Export resource_staging.csv from CartoDB**
 * **Run check_harvest_folders.py for data sets in resource_staging.csv**
 * **Run harvest_resource_processor.py to process data sets in resource_staging.csv**
-* Index: 
+* Index: https://github.com/VertNet/dwc-indexer/wiki/Index-Workflow
 * Check files in GCS directory tree 'processed' for duplicates and counts using bigquery_loader.py
 * Load files from GCS directory tree 'processed' into BigQuery using bigquery_loader.py
 * Create Taxon Subset snapshots: https://github.com/VertNet/post-harvest-processor/wiki/Making-Snapshots
