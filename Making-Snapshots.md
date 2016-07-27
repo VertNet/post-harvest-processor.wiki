@@ -685,7 +685,8 @@ massunitsinferred,
 underivedlifestage,
 underivedsex,
 FROM [dumps.vertnet_latest]
-WHERE lower(class) like '%aves%'
+WHERE lower(class) like 'av%' OR
+lower(class) like '%bird%'
 ```
 
 Click on the Show Options button. Click on the Select Table button. Enter vertnet_latest_birds as the Table ID. Click on the OK button.
