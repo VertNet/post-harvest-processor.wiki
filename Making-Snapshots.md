@@ -27,7 +27,7 @@ This will generate numerous shards of the complete latest VertNet dump on Google
 ## Create Amphibian Subset Table
 This step is unnecessary if the tables vertnet_latest_amphibians is already populated from the latest full dump from the VertNet harvest. 
 
-In the BigQuery console, select the table vertnet_latest as a source. Click on Query Table. The SQL statement will be ```SELECT  FROM [dumps.vertnet_latest] LIMIT 1000```. Replace the SQL statement with the following. Two odd things have been done here, the first is to add a column to designate the beginning of the record. This is to facilitate the removal of non-printing characters that may make havoc of the record structure. The second is the renaming of the 'references' field to dc_references to avoid an SQL syntax error in BigQuery.
+In the BigQuery console, select the table vertnet_latest as a source. Click on Query Table. The SQL statement will be ```SELECT  FROM [dumps.vertnet_latest] LIMIT 1000```. Replace this SQL statement with the one below. Two odd things have been done here, the first is to add a column to designate the beginning of the record. This is to facilitate the removal of non-printing characters that may make havoc of the record structure. The second is the renaming of the 'references' field to dc_references to avoid an SQL syntax error in BigQuery.
 
 ```
 SELECT
