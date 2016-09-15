@@ -23,6 +23,7 @@ python check_harvest_folders.py
 ```
 python harvest_resource_processor.py
 ```
+* Remove data set from index (if necessary, for new occurrenceIDs or records removed): https://github.com/VertNet/dwc-indexer/wiki/Index-Workflow
 * Index: https://github.com/VertNet/dwc-indexer/wiki/Index-Workflow
 * Check files in GCS directory tree 'processed' for duplicates and counts using bigquery_loader.py
 * Load files from GCS directory tree 'processed' into BigQuery using bigquery_loader.py
