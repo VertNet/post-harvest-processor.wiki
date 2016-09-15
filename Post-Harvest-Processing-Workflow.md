@@ -5,7 +5,12 @@ The post-harvest processor is a series of steps in a broader data mobilization w
 * Update data set metadata in VertNet CartoDB resource and resource_staging tables
 * Harvest to Google Cloud Storage with gulo: https://github.com/VertNet/gulo/wiki/Harvest-Workflow
 * **Update harvestfolder field in VertNet CartoDB resource_staging table**
-* **Export resource_staging.csv from CartoDB** (for resources harvested)
+* **Export resource_staging.csv from CartoDB** (for resources harvested) Use, for example: 
+```SELECT icode,gbifdatasetid,harvestfolder 
+FROM resource_staging
+WHERE 
+lastindexed='2016-09-15'
+```
 * **Run check_harvest_folders.py for data sets in resource_staging.csv**
 * **Run harvest_resource_processor.py to process data sets in resource_staging.csv**
 * Index: https://github.com/VertNet/dwc-indexer/wiki/Index-Workflow
