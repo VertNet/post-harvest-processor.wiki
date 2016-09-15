@@ -14,7 +14,15 @@ WHERE
 lastindexed='2016-09-15'
 ```
 * **Run check_harvest_folders.py for data sets in resource_staging.csv**
+
+```
+python check_harvest_folders.py
+```
 * **Run harvest_resource_processor.py to process data sets in resource_staging.csv**
+
+```
+python harvest_resource_processor.py
+```
 * Index: https://github.com/VertNet/dwc-indexer/wiki/Index-Workflow
 * Check files in GCS directory tree 'processed' for duplicates and counts using bigquery_loader.py
 * Load files from GCS directory tree 'processed' into BigQuery using bigquery_loader.py
