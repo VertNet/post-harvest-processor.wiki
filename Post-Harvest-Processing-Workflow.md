@@ -13,10 +13,10 @@ FROM resource_staging
 WHERE 
 lastindexed='2016-09-15'
 ```
-* **Run check_harvest_folders.py for data sets in resource_staging.csv**
+* **Run check_harvest_folder_GCS.py for data sets in resource_staging.csv**
 
 ```
-python check_harvest_folders.py
+python check_harvest_folder_GCS.py
 ```
 * **Run harvest_resource_processor.py to process data sets in resource_staging.csv**
 
