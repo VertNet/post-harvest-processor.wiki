@@ -2,12 +2,12 @@ VertNet Taxon Snapshot DOIs (most current at top).
 
 September 2016 - CyVerse
 
-*Amphibia – dx.doi.org/10.7946/P2F59W
-*Aves – dx.doi.org/10.7946/P2K01C
-*Fishes – dx.doi.org/10.7946/P2PP4B
-*Mammalia – dx.doi.org/10.7946/P2TG68
-*Reptilia - dx.doi.org/10.7946/P2Z59J
-*Traits – dx.doi.org/10.7946/P23011
+* Amphibia – dx.doi.org/10.7946/P2F59W
+* Aves – dx.doi.org/10.7946/P2K01C
+* Fishes – dx.doi.org/10.7946/P2PP4B
+* Mammalia – dx.doi.org/10.7946/P2TG68
+* Reptilia - dx.doi.org/10.7946/P2Z59J
+* Traits – dx.doi.org/10.7946/P23011
 
 
 October 2015 - CyVerse
