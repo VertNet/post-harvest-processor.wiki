@@ -1,6 +1,6 @@
-VertNet Taxon Snapshot DOIs (most current at top).
+# VertNet Taxon Snapshot DOIs (most current at top).
 
-September 2016 - CyVerse
+## September 2016 - CyVerse
 
 * Amphibia – dx.doi.org/10.7946/P2F59W
 * Aves – dx.doi.org/10.7946/P2K01C
@@ -10,7 +10,7 @@ September 2016 - CyVerse
 * Traits – dx.doi.org/10.7946/P23011
 
 
-October 2015 - CyVerse
+## October 2015 - CyVerse
 
 * Amphibia – dx.doi.org/10.7946/P2VC7X
 * Aves – dx.doi.org/ 10.7946/P2059V
@@ -19,7 +19,7 @@ October 2015 - CyVerse
 * Reptilia – dx.doi.org/10.7946/P2CC7K
 
 
-April 2015 - KNB
+## April 2015 - KNB
 
 * Amphibia - https://knb.ecoinformatics.org/#view/doi:10.5063/F1VX0DF9
 * Aves - https://knb.ecoinformatics.org/#view/doi:10.5063/F1MG7MDB
