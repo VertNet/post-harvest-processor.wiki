@@ -1,5 +1,4 @@
 # VertNet Taxon Snapshot DOIs
-## (Most current at top)
 
 ## September 2016 - CyVerse
 
