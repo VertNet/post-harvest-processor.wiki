@@ -21,8 +21,8 @@
 
 ## April 2015 - KNB
 
-* Amphibia - https://knb.ecoinformatics.org/#view/doi:10.5063/F1VX0DF9
-* Aves - https://knb.ecoinformatics.org/#view/doi:10.5063/F1MG7MDB
-* Fishes - https://knb.ecoinformatics.org/#view/doi:10.5063/F1R49NQB
-* Mammalia -https://knb.ecoinformatics.org/#view/doi:10.5063/F1GQ6VPM 
-* Reptilia - https://knb.ecoinformatics.org/#view/doi:10.5063/F10P0WX6
+* Amphibia - dx.doi.org/10.5063/F1VX0DF9
+* Aves - dx.doi.org/10.5063/F1MG7MDB
+* Fishes - dx.doi.org/10.5063/F1R49NQB
+* Mammalia - dx.doi.org/10.5063/F1GQ6VPM
+* Reptilia - dx.doi.org/10.5063/F10P0WX6
