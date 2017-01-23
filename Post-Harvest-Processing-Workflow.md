@@ -11,7 +11,8 @@ The post-harvest processor is a series of steps in a broader data mobilization w
 SELECT icode,gbifdatasetid,harvestfolder 
 FROM resource_staging
 WHERE 
-lastindexed='2016-09-15'
+lastindexed='2017-01-23'
+ORDER BY icode, gbifdatasetid ASC
 ```
 * **Run check_harvest_folder_GCS.py for data sets in resource_staging.csv**
 
