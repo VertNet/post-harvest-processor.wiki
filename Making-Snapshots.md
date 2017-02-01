@@ -1,3 +1,5 @@
+[Input Form](https://docs.google.com/forms/d/e/1FAIpQLSekd0QSdgiK5ujh6CLZPx9kKTcS-mJRNK_pGWk3b3fHv4x4gQ/viewform?c=0&w=1) 
+
 [Page derived from https://github.com/VertNet/bigquery/wiki/Making-Snapshots]
 
 This page describes the process for creating snapshots of VertNet. New snapshots should be made when a new full dump is created.
