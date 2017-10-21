@@ -20,7 +20,7 @@ ORDER BY icode, gbifdatasetid ASC
 python check_harvest_folder_GCS.py
 ```
 
-* Remove any previous post-harvest files from the GCS directory tree 'processed' for the data source
+* **Remove any previous post-harvest files from the GCS directory tree 'processed' for the data source**
 
 * **Run harvest_resource_processor.py to process data sets in resource_staging.csv**
 
