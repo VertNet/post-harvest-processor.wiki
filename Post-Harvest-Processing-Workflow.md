@@ -2,7 +2,22 @@ The post-harvest processor is a series of steps in a broader data mobilization w
 
 * Pre-publication data preparation with VertNet toolkit ("migrator"): https://github.com/VertNet/toolkit/wiki
 * Publish to IPT: [reference needed] or https://github.com/gbif/ipt/wiki/IPT2ManualNotes.wiki
-* Update data set metadata in VertNet CartoDB resource and resource_staging tables
+* Update data set metadata in VertNet Carto resource_staging table. When complete, use the SQL window to execute
+```
+DELETE from resource
+```
+
+, then 
+
+```
+INSERT INTO resource
+(
+cartodb_id, title, url, created_at, updated_at, the_geom, eml, dwca, pubdate, orgname, description, emlrights, contact, email, icode, ipt, count, citation, networks, collectioncount, orgcountry, orgstateprovince, orgcity, source_url, migrator, license, lastindexed, gbifdatasetid, gbifpublisherid, doi) 
+SELECT 
+cartodb_id, title, url, created_at, updated_at, the_geom, eml, dwca, pubdate, orgname, description, emlrights, contact, email, icode, ipt, count::integer, citation, networks, collectioncount, orgcountry, orgstateprovince, orgcity, source_url, migrator, license, lastindexed, gbifdatasetid, gbifpublisherid, doi 
+from resource_staging 
+where ipt=True and networks like '%Vert%' 
+```
 * Harvest to Google Cloud Storage with gulo: https://github.com/VertNet/gulo/wiki/Harvest-Workflow
 * **Update harvestfolder field in VertNet CartoDB resource_staging table**
 * **Export resource_staging.csv from CartoDB** (for resources harvested), to the folder post-harvest-processor/lib/data, replacing the existing copy of the file. Use, for example: 
