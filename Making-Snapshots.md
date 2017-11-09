@@ -463,6 +463,11 @@ lower(class) LIKE '%elasmobr%' OR
 lower(class)='leptocardii' OR
 lower(class)='myxini' OR
 lower(class)='pisces' OR
+lower(class)='galeaspida' OR
+lower(class)='hyperoartia' OR
+lower(class)='osteosctraci' OR
+lower(class)='petromyzontidae' OR
+lower(class)='pteraspidomorphi' OR
 lower(class)='placodermi'
 ```
 
