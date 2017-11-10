@@ -44,6 +44,7 @@ python harvest_resource_processor.py
 ```
 * Remove data set from index (if necessary, for new occurrenceIDs or records removed): https://github.com/VertNet/dwc-indexer/wiki/Index-Workflow
 * Index: https://github.com/VertNet/dwc-indexer/wiki/Index-Workflow
+* Remove any resources that should not be in the BigQuery snapshot by removing that resource from the GCS directory tree 'processed'.
 * Check files in GCS directory tree 'processed' for duplicates and counts using bigquery_loader.py
 * Load files from GCS directory tree 'processed' into BigQuery using bigquery_loader.py
 * Create Taxon Subset snapshots: https://github.com/VertNet/post-harvest-processor/wiki/Making-Snapshots
