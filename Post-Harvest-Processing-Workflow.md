@@ -59,6 +59,14 @@ DELETE
 FROM dumps.full_20171112
 WHERE gbifdatasetid='[]'
 ```
+Check for data sets using the pattern:
+```
+SELECT icode, gbifdatasetid, count(*) as reps
+FROM dumps.full_20171112
+group by icode, gbifdatasetid
+order by icode, gbifdatasetid ASC
+```
+
 Reload only missing data sets with bigquery_loader.py until the set is complete.
 
 * Remove any resources that should not be in the BigQuery snapshot by removing that resource from the GCS directory tree 'processed'.
