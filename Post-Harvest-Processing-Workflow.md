@@ -45,7 +45,7 @@ python harvest_resource_processor.py
 
 ## Load BigQuery
 * Load files from GCS directory tree 'processed' into BigQuery using bigquery_loader.py
-* Check for duplication and omission folowing the loading process. Find data sets that have duplicates using the following pattern:
+* Check for duplication and omission following the loading process. Find data sets that have duplicates using the following pattern:
 ```
 SELECT icode, gbifdatasetid, occurrenceid, count(*) as reps
 FROM dumps.full_20171112
