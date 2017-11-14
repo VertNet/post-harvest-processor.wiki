@@ -10,16 +10,16 @@ Select the table vertnet_latest_amphibians.
 
 Click on the Show Options button. 
 
+In the Select Destination Table dialog:
+* Project: vertnet-portal
+* Dataset: dumps
+* Table ID: vertnet_latest_amphibiaweb
+
 Select the following options:
 
 * Write Preference: Overwrite table
 * Results Size: Allow Large Results
 * Results Schema: Flatten Results
-
-In the Select Destination Table dialog:
-* Project: vertnet-portal
-* Dataset: dumps
-* Table ID: vertnet_latest_amphibiaweb
 
 Enter the following in the New Query text box:
 ```
