@@ -20,6 +20,7 @@ Select the following options:
 * Write Preference: Overwrite table
 * Results Size: Allow Large Results
 * Results Schema: Flatten Results
+* SQL dialect: Use Legacy SQL
 
 Enter the following in the New Query text box:
 ```
