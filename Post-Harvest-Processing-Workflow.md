@@ -17,8 +17,8 @@ from resource_staging
 where ipt=True and networks like '%Vert%' 
 ```
 * Harvest to Google Cloud Storage with gulo: https://github.com/VertNet/gulo/wiki/Harvest-Workflow
-* **Update harvestfolder field in VertNet CartoDB resource_staging table**
-* **Export resource_staging.csv from CartoDB** (for resources harvested), to the folder post-harvest-processor/lib/data, replacing the existing copy of the file. Use, for example: 
+* **Update harvestfolder field in VertNet Carto resource_staging table**
+* **Export resource_staging.csv from Carto** (for resources harvested), to the folder post-harvest-processor/lib/data, replacing the existing copy of the file. Use, for example: 
 
 ```
 SELECT icode,gbifdatasetid,harvestfolder 
