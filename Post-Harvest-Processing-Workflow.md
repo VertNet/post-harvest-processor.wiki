@@ -32,6 +32,29 @@ ORDER BY icode, gbifdatasetid ASC
 ```
 python check_harvest_folder_GCS.py
 ```
+If the environment does not encounter the necessary libraries, use a virtual environment with characteristics shown below.
+
+See https://cloud.google.com/python/setup#installing_and_using_virtualenv
+See https://cloud.google.com/python/setup
+See https://virtualenv.pypa.io/en/stable/userguide/
+
+For check_harvest_folder_GCS.py. In ./lib...
+pip2 install --upgrade virtualenv
+virtualenv --python python2.7 env
+source env/bin/activate
+pip install --upgrade google-cloud-bigquery
+pip install httplib2
+pip install apiclient
+pip install --upgrade google-api-python-client
+pip install arrow
+pip install unidecode
+deactivate
+
+For harvest_resource_processor.py. In ./lib...
+pip install regex
+
+import google
+print google.__path__
 
 * **Remove any previous post-harvest files from the GCS directory tree 'processed' for the data source**
 
