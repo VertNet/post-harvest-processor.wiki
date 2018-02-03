@@ -34,11 +34,12 @@ python check_harvest_folder_GCS.py
 ```
 If the environment does not encounter the necessary libraries, use a virtual environment with characteristics shown below.
 
-See https://cloud.google.com/python/setup#installing_and_using_virtualenv
-See https://cloud.google.com/python/setup
-See https://virtualenv.pypa.io/en/stable/userguide/
+See https://cloud.google.com/python/setup#installing_and_using_virtualenv<br>
+See https://cloud.google.com/python/setup<br>
+See https://virtualenv.pypa.io/en/stable/userguide/<br>
 
-For check_harvest_folder_GCS.py. In ./lib...
+For check_harvest_folder_GCS.py. In ./lib...<br>
+```
 pip2 install --upgrade virtualenv
 virtualenv --python python2.7 env
 source env/bin/activate
@@ -48,13 +49,15 @@ pip install apiclient
 pip install --upgrade google-api-python-client
 pip install arrow
 pip install unidecode
-deactivate
+```
 
-For harvest_resource_processor.py. In ./lib...
+For harvest_resource_processor.py. In addition, in ./lib...
+```
 pip install regex
-
 import google
 print google.__path__
+```
+turn off the environment with ```deactivate```.
 
 * **Remove any previous post-harvest files from the GCS directory tree 'processed' for the data source**
 
