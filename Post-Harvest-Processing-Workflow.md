@@ -57,11 +57,12 @@ pip install regex
 import google
 print google.__path__
 ```
-turn off the environment with ```deactivate```.
 
 * **Remove any previous post-harvest files from the GCS directory tree 'processed' for the data source**
 
 * **Run harvest_resource_processor.py to process data sets in resource_staging.csv**
+
+Turn off the environment with ```deactivate```.
 
 ```
 python harvest_resource_processor.py
