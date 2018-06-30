@@ -38,7 +38,12 @@ See https://cloud.google.com/python/setup#installing_and_using_virtualenv<br>
 See https://cloud.google.com/python/setup<br>
 See https://virtualenv.pypa.io/en/stable/userguide/<br>
 
-For check_harvest_folder_GCS.py. In ./lib...<br>
+If the environment has already been built, it can be activated from the ./lib folder with:<br> 
+```
+source env/bin/activate
+```
+
+Otherwise, build it and activate it in order to run check_harvest_folder_GCS.py. In ./lib...<br>
 ```
 pip2 install --upgrade virtualenv
 virtualenv --python python2.7 env
