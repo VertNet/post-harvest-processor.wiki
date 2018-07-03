@@ -66,12 +66,12 @@ print google.__path__
 * **Remove any previous post-harvest files from the GCS directory tree 'processed' for the data source**
 
 * **Run harvest_resource_processor.py to process data sets in resource_staging.csv**
-
-Turn off the environment with ```deactivate```.
-
 ```
 python harvest_resource_processor.py
 ```
+
+Turn off the environment with ```deactivate```.
+
 * Remove data set from index (if necessary, for new occurrenceIDs or records removed): https://github.com/VertNet/dwc-indexer/wiki/Index-Workflow
 * Index: https://github.com/VertNet/dwc-indexer/wiki/Index-Workflow
 
