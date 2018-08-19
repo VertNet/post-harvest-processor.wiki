@@ -43,7 +43,9 @@ If the environment has already been built, it can be activated from the ./lib fo
 source env/bin/activate
 ```
 
-Otherwise, build it and activate it in order to run check_harvest_folder_GCS.py. In ./lib...<br>
+Otherwise, build it and activate it in order to run check_harvest_folder_GCS.py. See https://stackoverflow.com/questions/4757178/how-do-you-set-your-pythonpath-in-an-already-created-virtualenv for how to invoke a distinct PYTHONPATH from activate and to restore the pre-env PYTHONPATH in deactivate.
+
+Then, in ./lib...<br>
 ```
 pip2 install --upgrade virtualenv
 virtualenv --python python2.7 env
