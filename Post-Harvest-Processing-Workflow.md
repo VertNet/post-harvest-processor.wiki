@@ -1,8 +1,11 @@
 The post-harvest processor is a series of steps in a broader data mobilization workflow employed by VertNet (see https://github.com/VertNet/toolkit/wiki/Mobilization-Steps). Following are the steps in that workflow, with the post-processor steps highlighted in bold.
 
-* Pre-publication data preparation with VertNet toolkit ("migrator"): https://github.com/VertNet/toolkit/wiki
-* Publish to IPT: [reference needed] or https://github.com/gbif/ipt/wiki/IPT2ManualNotes.wiki
-* Update data set metadata in VertNet Carto resource_staging table. When complete, use the SQL window to execute
+* "Migrate" reparation data from original form to Darwin Core CSV (and extensions) with VertNet toolkit ("migrator"): https://github.com/VertNet/toolkit/wiki
+* Publish data set to IPT: https://github.com/gbif/ipt/wiki/IPT2ManualNotes.wiki
+* Harvest to Google Cloud Storage with gulo: https://github.com/VertNet/gulo/wiki/Harvest-Workflow
+* **Add or update data set metadata in VertNet Carto resource_staging table**
+* **Update harvestfolder field in VertNet Carto resource_staging table**
+* **Replace Carto resource table from the resource_staging master copy using the following**:
 ```
 DELETE from resource
 ```
@@ -16,22 +19,13 @@ cartodb_id, title, url, created_at, updated_at, the_geom, eml, dwca, pubdate, or
 from resource_staging 
 where ipt=True and networks like '%Vert%' 
 ```
-* Harvest to Google Cloud Storage with gulo: https://github.com/VertNet/gulo/wiki/Harvest-Workflow
-* **Update harvestfolder field in VertNet Carto resource_staging table**
-* **Export resource_staging.csv from Carto** (for resources harvested), to the folder post-harvest-processor/lib/data, replacing the existing copy of the file. Use, for example: 
+* **Run check_harvest_folder_GCS.py** with for the harvest folder of interest:
 
 ```
-SELECT icode,gbifdatasetid,harvestfolder 
-FROM resource_staging
-WHERE 
-lastindexed='2017-01-23'
-ORDER BY icode, gbifdatasetid ASC
+python check_harvest_folder_GCS.py -c [cartodb_id] -u https://vertnet.carto.com/api/v2/sql -b vertnet-harvesting/data/2018-09-21/%
 ```
-* **Run check_harvest_folder_GCS.py for data sets in resource_staging.csv**
+where -c refers to the Carto API key, -u is the Carto API URL, and -b is the Google Cloud Storage harvest folder to check. 
 
-```
-python check_harvest_folder_GCS.py
-```
 If the environment does not encounter the necessary libraries, use a virtual environment with characteristics shown below.
 
 See https://cloud.google.com/python/setup#installing_and_using_virtualenv<br>
@@ -67,10 +61,11 @@ print google.__path__
 
 * **Remove any previous post-harvest files from the GCS directory tree 'processed' for the data source**
 
-* **Run harvest_resource_processor.py to process data sets in resource_staging.csv**
+* **Run harvest_resource_processor.py to process data sets in resource_staging.csv**. Example:
 ```
-python harvest_resource_processor.py
+python harvest_resource_processor.py -c [cartodb_id] -u https://vertnet.carto.com/api/v2/sql -b vertnet-harvesting/data/2018-09-21/%
 ```
+where -c refers to the Carto API key, -u is the Carto API URL, and -b is the Google Cloud Storage harvest folder to check. 
 
 Turn off the environment with ```deactivate```.
 
