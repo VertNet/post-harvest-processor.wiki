@@ -19,7 +19,7 @@ cartodb_id, title, url, created_at, updated_at, the_geom, eml, dwca, pubdate, or
 from resource_staging 
 where ipt=True and networks like '%Vert%' 
 ```
-* **Run check_harvest_folder_GCS.py** with for the harvest folder of interest:
+* **Run check_harvest_folder_GCS.py** for the harvest folder of interest:
 
 ```
 python check_harvest_folder_GCS.py -c [cartodb_id] -u https://vertnet.carto.com/api/v2/sql -b vertnet-harvesting/data/2018-09-21/%
