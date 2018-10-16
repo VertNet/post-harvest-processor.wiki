@@ -4,6 +4,8 @@ The post-harvest processor is a series of steps in a broader data mobilization w
 * Publish data set to IPT: https://github.com/gbif/ipt/wiki/IPT2ManualNotes.wiki
 * Harvest to Google Cloud Storage with gulo: https://github.com/VertNet/gulo/wiki/Harvest-Workflow
 * **Add or update data set metadata in VertNet Carto resource_staging table**
+* **Remove any previous harvest files from the GCS directory tree 'data' for the data source. The harvest files will be in a folder for the date on which the resource was last harvested.**
+* **Remove any previous post-harvest files from the GCS directory tree 'processed' for the data source**
 * **Update harvestfolder field in VertNet Carto resource_staging table**
 * **Replace Carto resource table from the resource_staging master copy using the following**:
 ```
@@ -58,8 +60,6 @@ pip install regex
 import google
 print google.__path__
 ```
-
-* **Remove any previous post-harvest files from the GCS directory tree 'processed' for the data source**
 
 * **Run harvest_resource_processor.py to process data sets in resource_staging.csv**. Example:
 ```
