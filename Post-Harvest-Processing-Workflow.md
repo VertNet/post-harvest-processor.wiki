@@ -19,12 +19,12 @@ cartodb_id, title, url, created_at, updated_at, the_geom, eml, dwca, pubdate, or
 from resource_staging 
 where ipt=True and networks like '%Vert%' 
 ```
-* **Run check_harvest_folder_GCS.py** for the harvest folder of interest:
+* **Run check_harvest_folder_GCS.py** for the parent harvest folder of interest:
 
 ```
-python check_harvest_folder_GCS.py -c [cartodb_id] -u https://vertnet.carto.com/api/v2/sql -b vertnet-harvesting/data/2018-09-21/%
+python check_harvest_folder_GCS.py -c [cartodb_id] -b vertnet-harvesting/data/2018-09-21/
 ```
-where -c refers to the Carto API key, -u is the Carto API URL, and -b is the Google Cloud Storage harvest folder to check. 
+where -c refers to the Carto API key and -b is the Google Cloud Storage harvest folder for the harvest date to check. 
 
 If the environment does not encounter the necessary libraries, use a virtual environment with characteristics shown below.
 
