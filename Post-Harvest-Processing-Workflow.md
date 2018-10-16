@@ -63,9 +63,9 @@ print google.__path__
 
 * **Run harvest_resource_processor.py to process data sets in resource_staging.csv**. Example:
 ```
-python harvest_resource_processor.py -c [cartodb_id] -u https://vertnet.carto.com/api/v2/sql -b vertnet-harvesting/data/2018-09-21/%
+python harvest_resource_processor.py -c [cartodb_id] -b vertnet-harvesting/data/2018-09-21/
 ```
-where -c refers to the Carto API key, -u is the Carto API URL, and -b is the Google Cloud Storage harvest folder to check. 
+where -c refers to the Carto API key and -b is the Google Cloud Storage parent harvest folder to check. 
 
 Turn off the environment with ```deactivate```.
 
