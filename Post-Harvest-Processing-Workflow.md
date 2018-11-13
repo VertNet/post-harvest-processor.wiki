@@ -24,7 +24,7 @@ where ipt=True and networks like '%Vert%'
 * **Run check_harvest_folder_GCS.py** for the parent harvest folder of interest:
 
 ```
-python check_harvest_folder_GCS.py -c [cartodb_id] -b vertnet-harvesting/data/2018-09-21/%
+python check_harvest_folder_GCS.py -b vertnet-harvesting/data/2018-09-21/% -c [cartodb_id]
 ```
 where -c refers to the Carto API key and -b is the Google Cloud Storage harvest folder for the harvest date to check. 
 
@@ -68,7 +68,7 @@ python harvest_resource_processor.py -c [cartodb_id] -b vertnet-harvesting/data/
 
 For a specific Institution:
 ```
-python harvest_resource_processor.py -c [cartodb_id] -b vertnet-harvesting/data/2018-11-04/CHAS%
+python harvest_resource_processor.py -b vertnet-harvesting/data/2018-11-04/CHAS% -c [cartodb_id]
 ```
 
 where -c refers to the Carto API key and -b is the Google Cloud Storage parent harvest folder to check. 
