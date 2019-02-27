@@ -61,6 +61,11 @@ import google
 print google.__path__
 ```
 
+Update gcloud components to latest versions before proceeding:
+```
+gcloud components update
+```
+
 * **Run harvest_resource_processor.py to process data sets in resource_staging.csv**. Examples:
 ```
 python harvest_resource_processor.py -b vertnet-harvesting/data/2018-09-21/% -c [cartodb_id]
